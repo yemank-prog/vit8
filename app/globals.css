@@ -1,0 +1,13 @@
+
+.container {
+  padding: 20px;
+  background-color: white !important;
+  color: black !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark-mode {
+  background-color: #222 !important;
+  color: white !important;
+}
+
